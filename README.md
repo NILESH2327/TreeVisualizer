@@ -1,58 +1,76 @@
-# Tree-Visualizer  
+# 🌳 Tree Visualizer
 
-## Overview  
-**Tree-Visualizer** is a web-based tool that allows users to input an array of numbers and visualize its transformation into different tree structures. Users can choose from sorting and visualizing the data into **Binary Tree, Binary Search Tree (BST), Min Heap,** or **Max Heap** formats.  
+An interactive **Data Structures and Algorithms (DSA)** project that visualizes different tree structures from a given array. It helps users understand how various tree data structures are built and organized.
 
-## Features  
-- **Array Input:** Users can enter a custom array of numbers.  
-- **Tree Visualizations:** Converts the array into various tree structures:  
-  - Binary Tree  
-  - Binary Search Tree (BST)  
-  - Min Heap  
-  - Max Heap  
-- **Sorting & Processing:** The tool sorts and organizes the data based on the selected tree structure.  
-- **Interactive Display:** A graphical representation of the selected tree structure is provided.  
+## 🚀 Features
 
-## Technologies Used  
-- **Frontend:** HTML, CSS, JavaScript  
-- **Visualization Library:** D3.js (or any other relevant library used for rendering trees)  
+- Input a custom array of integers
+- Visualize:
+  - Binary Tree
+  - Binary Search Tree (BST)
+  - Min Heap
+  - Max Heap
+- Interactive tree visualization
+- Simple and responsive interface
 
-## Installation  
+## 🛠️ Tech Stack
 
-### Prerequisites  
-- A web browser (Chrome, Firefox, Edge, etc.)  
-- (Optional) A local development server like **Live Server** for testing  
+- HTML5
+- CSS3
+- JavaScript
+- D3.js
 
-### Steps  
-1. **Clone the Repository:**  
-   ```bash
-   git clone https://github.com/garimabhayanaa/Tree-Visualizer
-   cd Tree-Visualizer
-2. **Open the index.html file in a browser.**
-- Alternatively, you can use a local server for better performance:
-  ```bash
-  npx live-server
-3. Interact with the Application:
-- Enter an array of numbers.
-- Select the desired tree visualization.
-- View the sorted and structured tree representation.
+## 📂 Project Setup
 
-## Usage
-1. **Input an Array**: Type or paste a list of numbers into the array input field.
-2. **Choose a Tree Type**: Select from Binary Tree, BST, Min Heap, or Max Heap.
-3. **Visualize**: Click the visualize button to generate the tree structure.
+Clone the repository:
 
-## Future Enhancements
-- Implement animations for tree transformations.
-- Allow users to insert/delete nodes dynamically.
-- Support additional tree types like AVL Trees and Red-Black Trees.
+```bash
+git clone https://github.com/NILESH2327/TreeVisualizer.git
+```
 
-## Contributing
-Contributions are welcome! Feel free to submit pull requests or open issues for improvements.
+Move to the project folder:
 
-## License
-This project is licensed under the MIT License.
+```bash
+cd TreeVisualizer
+```
 
-## Acknowledgments
-Thanks to the developers of JavaScript visualization libraries.
-Inspired by common data structure visualizers for better learning and understanding.
+Run the project:
+
+- Open `index.html` in your browser
+
+or
+
+```bash
+npx live-server
+```
+
+## 📖 How to Use
+
+1. Enter an array of numbers.
+2. Select a tree type.
+3. Click **Visualize**.
+4. Explore the generated tree.
+
+## 📚 Concepts Covered
+
+- Binary Tree
+- Binary Search Tree (BST)
+- Min Heap
+- Max Heap
+- Tree Construction
+- Heap Operations
+
+## 🎯 Future Improvements
+
+- AVL Tree Visualization
+- Red-Black Tree
+- Tree Traversals
+- Insert/Delete Nodes Animation
+
+## 👨‍💻 Author
+
+**Nilesh Kumar**
+
+- GitHub: https://github.com/NILESH2327
+
+⭐ If you found this project useful, consider giving it a star.
